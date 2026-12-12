@@ -53,5 +53,11 @@ Key Functions Demonstrated:
 ⚡ 100% Dynamic & Automated: Zero hardcoded values in calculated columns. Updating blue input cells automatically recalculates all outputs across sheets.
 🛡️ Audit-Ready Presentation: Gridlines removed, clear headers, zebra striping on wide tables, and frozen top rows for smooth scrolling.
 🚀 Modern + Classic Formula Integration: Demonstrates mastery over traditional functions (VLOOKUP, INDEX/MATCH) alongside modern Excel dynamic arrays (XLOOKUP, =FILTER).
-✨ Project compiled and ready for evaluation! ✨
+🤝 Connect with me :
+
+📧 email id:riddhichavda59@gmail.com
+
+   linkdin id: www.linkedin.com/in/RiddhiChavda592008
+
+📽️ Explanation Video :https://drive.google.com/file/d/1kiKet5HXj2Nsq4KASYwtJ5Tf2R0vd5JH/view?usp=sharing
 
